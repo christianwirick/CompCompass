@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "data-analyst",
+    "display_name": "Data Analyst",
+    "soc_code": "15-2041",
+    "bls_title": "Statisticians",
+    "proxy_note": "Data Analyst is currently represented using BLS SOC 15-2041 (Statisticians). Federal occupational classifications do not map perfectly to modern job titles.",
+    "active": true
+  }
+]

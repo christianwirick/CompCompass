@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Data (raw downloads are large; rebuild with `make data`)
+data/raw/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# IDE / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Env
+.env
