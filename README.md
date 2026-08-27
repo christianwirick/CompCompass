@@ -1,5 +1,20 @@
 # CompCompass
 
+<!-- repo-polish:start -->
+
+[![CI](https://github.com/christianwirick/CompCompass/actions/workflows/ci.yml/badge.svg)](https://github.com/christianwirick/CompCompass/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/Python-3.11%2B-blue)
+![React](https://img.shields.io/badge/React-19-blue)
+![TypeScript](https://img.shields.io/badge/TypeScript-6-blue)
+![License](https://img.shields.io/github/license/christianwirick/CompCompass)
+![Version](https://img.shields.io/badge/version-0.0.1-7D46D8)
+
+**[Live Demo →](https://christianwirick.github.io/CompCompass/)**
+
+![CompCompass dashboard](docs/screenshots/compcompass.png)
+
+<!-- repo-polish:end -->
+
 **Where does a Data Analyst's dollar go furthest?**
 
 CompCompass maps purchasing power across U.S. states by combining federal salary data with regional price parities. It answers a simple question: after adjusting for cost of living, which states offer the strongest real compensation?

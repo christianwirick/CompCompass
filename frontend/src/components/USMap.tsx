@@ -11,7 +11,6 @@ import type { StateData } from "../types";
 import { getPpiColor, getPpiBins, UNAVAILABLE_COLOR, HOVER_COLOR, SELECTED_COLOR } from "../utils/colors";
 import { formatCurrency, formatIndex, formatRpp } from "../utils/format";
 
-// @ts-expect-error us-atlas ships JSON, not typed
 import usTopoUrl from "us-atlas/states-10m.json?url";
 
 interface Props {
